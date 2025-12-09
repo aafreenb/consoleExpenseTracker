@@ -12,3 +12,4 @@
 /Users/Aafreen/Documents/consoleExpenseTracker/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.pdb
 /Users/Aafreen/Documents/consoleExpenseTracker/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.genruntimeconfig.cache
 /Users/Aafreen/Documents/consoleExpenseTracker/ConsoleApp1/obj/Debug/net10.0/ref/ConsoleApp1.dll
+/Users/Aafreen/Documents/consoleExpenseTracker/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.sourcelink.json

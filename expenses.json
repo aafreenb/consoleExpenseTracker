@@ -1,0 +1,12 @@
+{
+  "NextId": 2,
+  "Expenses": [
+    {
+      "Id": 1,
+      "Date": "2021-08-01T00:00:00",
+      "Category": "Grocery",
+      "Description": "Healthy Eating",
+      "Amount": 10000
+    }
+  ]
+}
